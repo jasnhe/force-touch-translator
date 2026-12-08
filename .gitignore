@@ -1,0 +1,7 @@
+node_modules/
+claude-helper/sandbox/*
+!claude-helper/sandbox/.keep
+pronunciation/pronunciation-helper
+*.caf
+.DS_Store
+*.backup-*
